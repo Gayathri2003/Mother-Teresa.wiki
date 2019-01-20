@@ -1,0 +1,18 @@
+Welcome to the Mother-Teresa wiki!
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "metadata": {
+    "collapsed": false
+   },
+   "outputs": [],
+   "source": [
+    "#C0ncepts 21-30 - IO\n",
+    "#Reading and writing to files\n",
+    "#Import libraries\n",
+    "import pandas as pd\n",
+    "import numpy as np"
+   ]
+  },
